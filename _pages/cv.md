@@ -11,7 +11,7 @@ redirect_from:
 
 <img class="illo illo-right" src="/images/illustrations/cv.svg" alt="">
 
-Available August 2027 (estimated). TN eligible (USMCA Statistician). A PDF version is available [here](/files/CV_Haoyao_Ruan.pdf).
+TN eligible (USMCA Statistician). A PDF version is available [here](/files/CV_Haoyao_Ruan.pdf).
 
 Education
 ======
@@ -25,12 +25,12 @@ Education
 Experience
 ======
 * **Biostatistician III (Intern)**, Novartis, Advanced Quantitative Sciences, New Jersey, USA. Summer 2026
-  * Built a Shiny app to track survival data maturity and predict events in oncology trials.
+  * Built an R Shiny app to monitor survival data maturity across oncology trials, helping the clinical team assess event accrual readiness and time analyses.
+  * Modelled future event timing with a piecewise exponential model to support study execution team planning for a late phase oncology programme.
 * **Research Consultant, Statistics (Full time)**, Cytel Inc., Real World Evidence and Advanced Analytics, Toronto, ON. Sep 2021 to Aug 2023
-  * Ran indirect treatment comparisons (MAIC, STC) for oncology submissions in relapsed/refractory multiple myeloma (Adv Ther, 2022) and BRCA1/2+ metastatic castration resistant prostate cancer (Adv Ther, 2024).
-  * Applied Bayesian borrowing to a first line NSCLC external control arm (J Comp Eff Res, 2024).
-  * First author on the variance and bias trade off of covariate adjustment in synthetic control methods (Value in Health, 2022).
-  * Worked with principal statisticians to turn new methods literature into applied oncology analyses, including survival models.
+  * Executed statistical analyses and contributed to SAP development for indirect treatment comparisons (MAIC, STC) supporting oncology regulatory and HTA submissions in relapsed/refractory multiple myeloma and BRCA1/2+ metastatic castration resistant prostate cancer.
+  * Coauthored a study evaluating Bayesian borrowing to augment a real world data external control arm in first line NSCLC.
+  * First author of a simulation study on the variance and bias trade off of covariate adjustment in synthetic control methods.
 * **Statistical Consultant (Full time)**, Environmental Resources Management (ERM), Toronto, ON. Oct 2019 to May 2021
   * Built multivariate models and statistical tests for environmental and health risk assessments, including BACI designs, GAMMs and bootstrap kernel density estimates.
   * Automated data pipelines and Shiny/R Markdown dashboards, cutting reporting time by 60%. Received the High Five Award for statistical reporting.
@@ -41,8 +41,9 @@ Experience
 
 Skills
 ======
-* **Methods:** Bayesian hierarchical models, MCMC, Bayesian borrowing; indirect treatment comparisons (MAIC, STC); external control arms; survival analysis; GLMMs, GAMMs; simulation based power analysis
-* **Software:** R (8+ years; Shiny, R Markdown), SAS, Python, SQL, LaTeX, Git, HPC (TACC, Compute Canada)
+* **Methods:** Bayesian hierarchical models, custom MCMC samplers in R (including Gibbs); indirect treatment comparisons (MAIC, STC); external and synthetic control arms; survival analysis; GLMMs, GAMMs; sparse reduced rank regression; bootstrap; Monte Carlo simulation and power analysis
+* **Machine learning:** Lasso, random forests, gradient boosting, neural networks, PCA, clustering, cross validation
+* **Software:** R (8+ years; Shiny, R Markdown), SAS (working knowledge), Python, SQL, LaTeX, Git, HPC (TACC, Compute Canada)
 
 Publications
 ======
