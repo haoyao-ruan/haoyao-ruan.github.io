@@ -15,7 +15,7 @@ TN eligible (USMCA Statistician). A PDF version is available [here](/files/CV_Ha
 
 Education
 ======
-* **Ph.D., Statistics and Data Science**, University of Texas at Arlington, 2023 to 2027 (expected summer 2027)
+* **Ph.D., Statistics and Data Science**, University of Texas at Arlington, 2023 to 2027 (expected May 2027)
   * Dissertation: Bayesian modeling for partially observed and aggregate data
   * Teaching Assistant: Bayesian Data Analysis (graduate)
 * **M.Sc., Statistics**, Simon Fraser University, 2017 to 2019

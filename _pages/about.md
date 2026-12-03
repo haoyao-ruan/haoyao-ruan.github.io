@@ -9,7 +9,7 @@ redirect_from:
 
 <img class="illo illo-right" src="/images/illustrations/intro.svg" alt="">
 
-I am a Ph.D. candidate in Statistics and Data Science at the **University of Texas at Arlington**, expected to graduate in summer 2027. My dissertation develops **Bayesian models for partially observed and aggregate data**.
+I am a Ph.D. candidate in Statistics and Data Science at the **University of Texas at Arlington**, expected to graduate in May 2027. My dissertation develops **Bayesian models for partially observed and aggregate data**.
 
 Before the Ph.D., I worked as a full time statistician in Canada for over three years; in summer 2026 I interned with Novartis.
 
