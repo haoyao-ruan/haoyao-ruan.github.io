@@ -47,6 +47,8 @@ Skills
 
 Publications
 ======
+* **First author:** Ruan, H., Wang, K., Lim, J., & Wang, X. (2026). Bias meets Bayes: Bayesian aggregation for peer and self-ranking. *Journal of the Royal Statistical Society Series A: Statistics in Society*, qnag122. [doi:10.1093/jrsssa/qnag122](https://doi.org/10.1093/jrsssa/qnag122)
+
 See the full list on the [Publications](/publications/) page.
 
 Presentation Awards and Service
