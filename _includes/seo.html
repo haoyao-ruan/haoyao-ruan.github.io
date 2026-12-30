@@ -69,6 +69,9 @@ with base_path so the result is always absolute.
 {% comment %} Twitter/X card tags are only emitted when the site configures a
 Twitter username (site.twitter.username), matching upstream behavior.
 {% endcomment %}
+{% unless site.twitter.username %}
+  {% if seo_image_abs %}<meta name="twitter:card" content="summary_large_image">{% endif %}
+{% endunless %}
 {% if site.twitter.username %}
   <meta name="twitter:site" content="@{{ site.twitter.username | replace: "@", "" }}">
   <meta name="twitter:title" content="{{ page.title | default: site.title | markdownify | strip_html | strip_newlines | escape_once }}">
@@ -132,7 +135,11 @@ Twitter username (site.twitter.username), matching upstream behavior.
 {% comment %} Open Graph protocol data (https://ogp.me/), used by social media {% endcomment %}
 <meta property="og:locale" content="{{ site.locale | default: "en" }}">
 <meta property="og:site_name" content="{{ site.title }}"> 
+{% if page.url == "/" %}
+<meta property="og:title" content="Haoyao Ruan | PhD Candidate in Statistics and Data Science">
+{% else %}
 <meta property="og:title" content="{{ page.title | default: site.title | markdownify | strip_html | strip_newlines | escape_once }}">
+{% endif %}
 {% if page.date %}
   <meta property="og:type" content="article">
 {% endif %}
