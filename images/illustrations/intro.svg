@@ -16,8 +16,8 @@
 <rect x="120" y="318" width="74" height="10" rx="5" fill="#b2bec3"/>
 <!-- body sitting -->
 <path d="M205,246 L205,200 C205,170 250,170 250,200 L250,246 Z" fill="#ffffff" stroke="#aeb9c2" stroke-width="1.8" stroke-linejoin="round"/>
-<path d="M180,250 L205,250 L205,210 C205,196 190,196 185,210 Z" fill="#ffffff" stroke="#aeb9c2" stroke-width="1.8" stroke-linejoin="round"/>
-<path d="M250,250 L275,250 L272,205 C270,194 255,196 253,210 Z" fill="#ffffff" stroke="#aeb9c2" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M180,250 L205,250 L205,210 C205,196 190,196 185,210 Z" fill="#f3c6a5"/><path d="M185,210 C190,196 205,196 205,210 L205,225 L183,225 Z" fill="#ffffff" stroke="#aeb9c2" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M250,250 L275,250 L272,205 C270,194 255,196 253,210 Z" fill="#f3c6a5"/><path d="M253,210 C255,196 270,194 272,205 L273,224 L251,224 Z" fill="#ffffff" stroke="#aeb9c2" stroke-width="1.8" stroke-linejoin="round"/>
 <circle cx="182" cy="248" r="8" fill="#f3c6a5"/><circle cx="276" cy="248" r="8" fill="#f3c6a5"/>
 
 <g transform="translate(228,160) scale(1.0)">

@@ -29,8 +29,8 @@
     <circle cx="-13" cy="8.5" r="3" fill="#f5a9a3" opacity="0.55"/><circle cx="13" cy="8.5" r="3" fill="#f5a9a3" opacity="0.55"/>
     <circle cx="-18.5" cy="14.5" r="2.7" fill="none" stroke="#e0b04c" stroke-width="0.9"/>
 </g>
-<path d="M118,220 L100,262 C98,272 112,276 116,268 L132,234 Z" fill="#ffffff" stroke="#aeb9c2" stroke-width="1.8" stroke-linejoin="round"/><circle cx="108" cy="270" r="8" fill="#f3c6a5"/>
-<path d="M200,220 L218,262 C220,272 206,276 202,268 L186,234 Z" fill="#ffffff" stroke="#aeb9c2" stroke-width="1.8" stroke-linejoin="round"/><circle cx="210" cy="270" r="8" fill="#f3c6a5"/>
+<path d="M118,220 L100,262 C98,272 112,276 116,268 L132,234 Z" fill="#f3c6a5"/><path d="M118.0,220.0 L110.3,235.3 L126.8,247.6 L132.0,234.0 Z" fill="#ffffff" stroke="#aeb9c2" stroke-width="1.8" stroke-linejoin="round"/><circle cx="108" cy="270" r="8" fill="#f3c6a5"/>
+<path d="M200,220 L218,262 C220,272 206,276 202,268 L186,234 Z" fill="#f3c6a5"/><path d="M200.0,220.0 L207.7,235.3 L191.2,247.6 L186.0,234.0 Z" fill="#ffffff" stroke="#aeb9c2" stroke-width="1.8" stroke-linejoin="round"/><circle cx="210" cy="270" r="8" fill="#f3c6a5"/>
 <!-- open book -->
 <path d="M112,276 L158,262 L158,290 L112,300 Z" fill="#ffffff" stroke="#b2bec3" stroke-width="3"/>
 <path d="M204,276 L158,262 L158,290 L204,300 Z" fill="#ffffff" stroke="#b2bec3" stroke-width="3"/>
