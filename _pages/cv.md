@@ -36,26 +36,26 @@ Experience
   * Built multivariate models and statistical tests for environmental and health risk assessments, including BACI designs, GAMMs and bootstrap kernel density estimates.
   * Automated data pipelines and Shiny/R Markdown dashboards, cutting reporting time by 60%. Received the High Five Award for statistical reporting.
   * Selected projects (each over 35 hours):
-    * Mine effects on aquatic ecosystems: data assessment, initial exploration, model selection (including BACI) and statistical tests for chemical and micro biological variables, with code templates for reports and visualizations, in R.
-    * Generalized additive mixed models: evaluated waterbird abundance and richness in the Jansen Lake area over time, in R.
-    * Kernel density estimation with spatial data: made maps and developed a bootstrap method for kernel density estimates with confidence intervals, using caribou migration satellite data, in R.
-    * Polynomial regression analysis: model selection among regression models, including polynomials of different degrees, for metal variables; projections and model fit plots, in R.
-    * Web scraping and text matching: wrote code to download HTML pages with company data and used regular expressions to identify objects of interest, in R.
-    * Greenhouse gas emission modeling: built stand level models to assess emissions for deforestation projects with the CBM-CFS3 modeling tool.
+    1. **Mine effects on aquatic ecosystems**: data assessment, initial exploration, model selection (including BACI) and statistical tests for chemical and micro biological variables, with code templates for reports and visualizations, in R.
+    2. **Generalized additive mixed models**: evaluated waterbird abundance and richness in the Jansen Lake area over time, in R.
+    3. **Kernel density estimation with spatial data**: made maps and developed a bootstrap method for kernel density estimates with confidence intervals, using caribou migration satellite data, in R.
+    4. **Polynomial regression analysis**: model selection among regression models, including polynomials of different degrees, for metal variables; projections and model fit plots, in R.
+    5. **Web scraping and text matching**: wrote code to download HTML pages with company data and used regular expressions to identify objects of interest, in R.
+    6. **Greenhouse gas emission modeling**: built stand level models to assess emissions for deforestation projects with the CBM-CFS3 modeling tool.
 * **Research Assistant (Part time)**, Simon Fraser University, Department of Linguistics, Burnaby, BC. 2019 to 2023
   * Ran GLMMs and power analyses for speech perception studies; co-author on five papers.
 * **Data Scientist (Co-op)**, Statistics Canada, Ottawa, ON. Summer 2018
   * Evaluated a machine learning record linkage method by Monte Carlo simulation.
 * **Junior Statistical Consultant (Part time)**, Simon Fraser University, Big Data Hub (Statistical Consulting Service), Burnaby, BC. Jan 2018 to Sep 2019
   * Provided statistical consulting on research projects from many fields. Selected projects:
-    * Population estimation: applied expansion and ratio estimation in R to estimate annual visitor numbers for planning, using vehicle attendance and occupancy survey data from two Vancouver regional parks.
-    * Mixed effects modeling: assessed effects on sound image positioning accuracy in an experiment, using mixed effects models and graphical summaries in R. Analyzed the combined effect of oil type and concentration on eelgrass in SAS.
-    * Text classification: evaluated the effect of concessive adverbial clauses in English with conditional inference trees, conditional random forests and logistic regression in R.
-    * Term net search tool: assisted the SFU Department of Education in developing a term net search tool (Flask, Python with spaCy, R), and built the classification models for key terms.
-    * Confirmatory factor analysis: evaluated survey measures on willingness to move in immigrant survey data, in R.
-    * User behavior analysis: explored time effects (day and night, weekday and weekend, season, year) in user behavior on movie data from Reddit, in R.
-    * Graphical exploratory analysis: explored the association between river grain size and chemical proportions with visualizations in R.
-    * Regression analysis: built and compared regression models of drug effects on insect flight ability in R.
+    1. **Population estimation**: applied expansion and ratio estimation in R to estimate annual visitor numbers for planning, using vehicle attendance and occupancy survey data from two Vancouver regional parks.
+    2. **Mixed effects modeling**: assessed effects on sound image positioning accuracy in an experiment, using mixed effects models and graphical summaries in R. Analyzed the combined effect of oil type and concentration on eelgrass in SAS.
+    3. **Text classification**: evaluated the effect of concessive adverbial clauses in English with conditional inference trees, conditional random forests and logistic regression in R.
+    4. **Term net search tool**: assisted the SFU Department of Education in developing a term net search tool (Flask, Python with spaCy, R), and built the classification models for key terms.
+    5. **Confirmatory factor analysis**: evaluated survey measures on willingness to move in immigrant survey data, in R.
+    6. **User behavior analysis**: explored time effects (day and night, weekday and weekend, season, year) in user behavior on movie data from Reddit, in R.
+    7. **Graphical exploratory analysis**: explored the association between river grain size and chemical proportions with visualizations in R.
+    8. **Regression analysis**: built and compared regression models of drug effects on insect flight ability in R.
 * **Research Assistant**, University of Toronto, Department of Political Science, Toronto, ON. Oct 2016 to Mar 2017
   * Cleaned text data and built structural topic models in R for a study of more than 8,000 citizens' letters to Chinese mayors' mailboxes.
   * The research was cited in The Economist, in the article "Chinese Officials Use Hotlines to Take the Public's Pulse".
