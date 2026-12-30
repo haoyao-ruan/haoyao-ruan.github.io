@@ -30,7 +30,7 @@ Experience
   * Modelled future event timing with a piecewise exponential model to support study execution team planning for a late phase oncology programme.
 * **Research Consultant, Statistics (Full time)**, Cytel Inc., Real World Evidence and Advanced Analytics, Toronto, ON. Sep 2021 to Aug 2023
   * Executed statistical analyses and contributed to SAP development for indirect treatment comparisons (MAIC, STC) supporting oncology regulatory and HTA submissions in relapsed/refractory multiple myeloma and BRCA1/2+ metastatic castration resistant prostate cancer.
-  * Coauthored a study evaluating Bayesian borrowing to augment a real world data external control arm in first line NSCLC.
+  * Coauthored a study evaluating Bayesian borrowing to augment a synthetic control arm in first line NSCLC; responsible for constructing the synthetic control arm from real world data.
   * First author of a simulation study on the variance and bias trade off of covariate adjustment in synthetic control methods.
 * **Statistical Consultant (Full time)**, Environmental Resources Management (ERM), Toronto, ON. Oct 2019 to May 2021
   * Built multivariate models and statistical tests for environmental and health risk assessments, including BACI designs, GAMMs and bootstrap kernel density estimates.
