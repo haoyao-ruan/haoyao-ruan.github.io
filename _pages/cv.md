@@ -21,6 +21,7 @@ Education
 * **M.Sc., Statistics**, Simon Fraser University, 2017 to 2019
   * Thesis: Covariance adjusted sparse reduced rank regression for imaging genetics data (ADNI)
 * **B.Sc., Applied Statistics, with Distinction**, University of Toronto, 2013 to 2017
+  * Peer Mentor, Department of Statistical Sciences, Jan to Apr 2017
 
 Experience
 ======
@@ -38,6 +39,11 @@ Experience
   * Ran GLMMs and power analyses for speech perception studies; co-author on five papers.
 * **Data Scientist (Co-op)**, Statistics Canada, Ottawa, ON. Summer 2018
   * Evaluated a machine learning record linkage method by Monte Carlo simulation.
+* **Junior Statistical Consultant (Part time)**, Simon Fraser University, Big Data Hub (statistical consulting), Burnaby, BC. Jan 2018 to Sep 2019
+  * Consulted with life science graduate students on the analysis of their experimental data, most often with mixed effects models for repeated measurements.
+* **Research Assistant**, University of Toronto, Department of Political Science, Toronto, ON. Oct 2016 to Mar 2017
+  * Cleaned text data and built structural topic models in R for a study of more than 8,000 citizens' letters to Chinese mayors' mailboxes.
+  * The research was cited in The Economist, in the article "Chinese Officials Use Hotlines to Take the Public's Pulse".
 
 Skills
 ======
