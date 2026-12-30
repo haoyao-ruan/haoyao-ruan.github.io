@@ -39,8 +39,16 @@ Experience
   * Ran GLMMs and power analyses for speech perception studies; co-author on five papers.
 * **Data Scientist (Co-op)**, Statistics Canada, Ottawa, ON. Summer 2018
   * Evaluated a machine learning record linkage method by Monte Carlo simulation.
-* **Junior Statistical Consultant (Part time)**, Simon Fraser University, Big Data Hub (statistical consulting), Burnaby, BC. Jan 2018 to Sep 2019
-  * Consulted with life science graduate students on the analysis of their experimental data, most often with mixed effects models for repeated measurements.
+* **Junior Statistical Consultant (Part time)**, Simon Fraser University, Big Data Hub (Statistical Consulting Service), Burnaby, BC. Jan 2018 to Sep 2019
+  * Provided statistical consulting on research projects from many fields. Selected projects:
+    * Population estimation: applied expansion and ratio estimation in R to estimate annual visitor numbers for planning, using vehicle attendance and occupancy survey data from two Vancouver regional parks.
+    * Mixed effects modeling: assessed effects on sound image positioning accuracy in an experiment, using mixed effects models and graphical summaries in R. Analyzed the combined effect of oil type and concentration on eelgrass in SAS.
+    * Text classification: evaluated the effect of concessive adverbial clauses in English with conditional inference trees, conditional random forests and logistic regression in R.
+    * Term net search tool: assisted the SFU Department of Education in developing a term net search tool (Flask, Python with spaCy, R), and built the classification models for key terms.
+    * Confirmatory factor analysis: evaluated survey measures on willingness to move in immigrant survey data, in R.
+    * User behavior analysis: explored time effects (day and night, weekday and weekend, season, year) in user behavior on movie data from Reddit, in R.
+    * Graphical exploratory analysis: explored the association between river grain size and chemical proportions with visualizations in R.
+    * Regression analysis: built and compared regression models of drug effects on insect flight ability in R.
 * **Research Assistant**, University of Toronto, Department of Political Science, Toronto, ON. Oct 2016 to Mar 2017
   * Cleaned text data and built structural topic models in R for a study of more than 8,000 citizens' letters to Chinese mayors' mailboxes.
   * The research was cited in The Economist, in the article "Chinese Officials Use Hotlines to Take the Public's Pulse".
