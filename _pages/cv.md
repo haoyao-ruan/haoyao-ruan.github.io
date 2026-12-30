@@ -35,6 +35,13 @@ Experience
 * **Statistical Consultant (Full time)**, Environmental Resources Management (ERM), Toronto, ON. Oct 2019 to May 2021
   * Built multivariate models and statistical tests for environmental and health risk assessments, including BACI designs, GAMMs and bootstrap kernel density estimates.
   * Automated data pipelines and Shiny/R Markdown dashboards, cutting reporting time by 60%. Received the High Five Award for statistical reporting.
+  * Selected projects (each over 35 hours):
+    * Mine effects on aquatic ecosystems: data assessment, initial exploration, model selection (including BACI) and statistical tests for chemical and micro biological variables, with code templates for reports and visualizations, in R.
+    * Generalized additive mixed models: evaluated waterbird abundance and richness in the Jansen Lake area over time, in R.
+    * Kernel density estimation with spatial data: made maps and developed a bootstrap method for kernel density estimates with confidence intervals, using caribou migration satellite data, in R.
+    * Polynomial regression analysis: model selection among regression models, including polynomials of different degrees, for metal variables; projections and model fit plots, in R.
+    * Web scraping and text matching: wrote code to download HTML pages with company data and used regular expressions to identify objects of interest, in R.
+    * Greenhouse gas emission modeling: built stand level models to assess emissions for deforestation projects with the CBM-CFS3 modeling tool.
 * **Research Assistant (Part time)**, Simon Fraser University, Department of Linguistics, Burnaby, BC. 2019 to 2023
   * Ran GLMMs and power analyses for speech perception studies; co-author on five papers.
 * **Data Scientist (Co-op)**, Statistics Canada, Ottawa, ON. Summer 2018
